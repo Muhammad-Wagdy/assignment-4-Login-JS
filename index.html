@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign In</title>
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- font awesome -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- style -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section class="d-flex justify-content-center align-items-center">
+  <div class="form position-relative d-flex flex-column justify-content-center align-items-center">
+    <h2 class="text-capitalize text-white">login</h2>
+    <div class="login w-100 p-3">
+      <form class="">
+        <div class="input-box">
+          <span class="icon fs-5"><i class="fa-solid fa-envelope"></i></span>
+          <input id="email" class="form-control text-white bg-transparent position-relative fw-medium" type="email" placeholder="Email" required>
+        </div>
+        <div class="input-box">
+          <span class="icon fs-5"><i class="fa-solid fa-lock"></i></span>
+          <input id="password" class="form-control text-white bg-transparent position-relative fw-medium" type="password" placeholder="Password" required>
+        </div>
+        <button id="btnLogin" type="submit" class="text-capitalize fw-medium">log in</button>
+        <p class="text-white text-center fw-medium fs-6 mt-5">Don't have an account? <a class="fw-bolder" href="signup.html">Register</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+  <!-- sweet alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <!--  JS -->
+  <script src="js/signin.js"></script>
+</body>
+</html>

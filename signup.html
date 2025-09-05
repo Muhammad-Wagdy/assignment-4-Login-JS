@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign Up</title>
+  <!-- bootstrap -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <!-- font awesome -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- style -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+<section class="d-flex justify-content-center align-items-center">
+  <div class="form position-relative d-flex flex-column justify-content-center align-items-center">
+    <h2 class="text-capitalize text-white">sign up</h2>
+    <div class="signup w-100 p-3">
+      <form class="">
+        <div class="input-box">
+          <span class="icon fs-5"><i class="fa-solid fa-user"></i></span>
+          <input id="username" class="form-control bg-transparent text-white position-relative fw-medium" type="text" placeholder="Username" required>
+        </div>
+        <div class="input-box">
+          <span class="icon fs-5"><i class="fa-solid fa-envelope"></i></span>
+          <input id="email" class="form-control bg-transparent text-white position-relative fw-medium" type="email" placeholder="Email" required>
+        </div>
+        <div class="input-box">
+          <span class="icon fs-5"><i class="fa-solid fa-lock"></i></span>
+          <input id="password" class="form-control bg-transparent text-white position-relative fw-medium" type="password" placeholder="Password" required>
+        </div>
+        <button id="btnSignup" type="submit" class=" text-capitalize fw-medium">sign up</button>
+        <p class="text-white text-center fw-medium fs-6 mt-3">Already have an account? <a class="fw-bolder" href="index.html">Sign In</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+  <!-- sweet alert -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <!-- bootstrap -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <!-- js -->
+  <script src="js/signup.js"></script>
+</body>
+</html>

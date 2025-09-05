@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar z-3 position-fixed top-0 start-0 w-100 py-1">
+  <div class="container d-flex justify-content-between text-center">
+    <h2 class="logo fs-2 mt-2 text-white">Codex</h2>
+    <ul class="list-unstyled d-flex align-items-center mt-3">
+      <li class="ms-5">
+        <a class="text-capitalize position-relative fs-5 text-white text-decoration-none fw-bold" href="#">home</a>
+      </li>
+      <li class="ms-5">
+        <a class="text-capitalize position-relative fs-5 text-white text-decoration-none fw-bold" href="#">about</a>
+      </li>
+      <li class="ms-5">
+        <a class="text-capitalize position-relative fs-5 text-white text-decoration-none fw-bold" href="#">services</a>
+      </li>
+      <li class="ms-5">
+        <a class="text-capitalize position-relative fs-5 text-white text-decoration-none fw-bold" href="#">contact</a>
+      </li>
+      <li class="ms-5">      
+        <button id="btnLogout" class="text-capitalize fs-5 fw-bold">log out</button>
+      </li>
+
+    </ul>
+  </div>
+</nav>
+<header class="d-flex align-items-center justify-content-center vh-100">
+<div class="container">
+  <div class="header-content flex-column d-flex justify-content-center align-items-center">
+    <h1 class="text-capitalize text-white fw-bolder">welcome,<span id="username"></span></h1>
+    <p class="text-capitalize text-white fs-4 mt-3 fw-bold">thanks for visiting our website</p>
+  </div>
+</div>
+</header>
+
+<!-- sweet alert -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<!-- js -->
+<script src="js/home.js"></script>
+
+</body>
+</html>

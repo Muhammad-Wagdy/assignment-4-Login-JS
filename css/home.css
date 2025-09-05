@@ -1,0 +1,55 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Courier New', Courier, monospace;
+}
+nav{
+  background: linear-gradient(rgba(0, 0, 0, 0.608));
+}
+nav a::after{
+  content: "";
+  width: 100%;
+  height: 3px;
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  background: white;
+  border-radius: 10px;
+  transform: scaleX(0);
+  transition: 0.5s;
+}
+nav a:hover::after{
+  transform: scaleX(1);
+
+}
+nav button{
+  width: 130px;
+  height: 40px;
+  background: transparent ;
+  color: white;
+  border: 2px solid white;
+  outline: none;
+  cursor: pointer;
+  border-radius: 6px;
+
+  transition: 0.5s;
+
+}
+nav button:hover{
+  background:white;
+  color: #162938;
+}
+header{
+  background-image:url(../images/background1.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+header .header-content{
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 4px 15px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  backdrop-filter: blur(20px);
+
+}
